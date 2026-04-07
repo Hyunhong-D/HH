@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="limo_with_roarm" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:include filename="$(find limo_description)/urdf/limo_four_diff.xacro" />
+  
+  <xacro:include filename="$(find roarm_description)/urdf/roarm_m3/roarm_m3.xacro" />
+
+  <joint name="limo_to_roarm_base_joint" type="fixed">
+    <parent link="base_link"/> 
+    <child link="roarm_base_link"/>
+    <origin xyz="-0.01 0.0 0.05" rpy="0 0 0"/> 
+  </joint>
+
+</robot>
